@@ -1,5 +1,5 @@
 # Run the complete analysis from the raw NHANES files to every table and figure.
-# Usage, from the repository root:  Rscript run_all.R
+# Usage, from the analysis-v2 directory:  Rscript run_all.R
 # Stages: download raw files (skipped when present) -> read -> derive cohort -> analyses -> figures.
 
 invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))   # figure labels use UTF-8 symbols
