@@ -1,0 +1,4 @@
+"test","numerator_df","denominator_df","F","p"
+"Overall BP-treatment group by three-level UACR category",10,119,0.686601868509246,0.735155077225506
+"Low-grade UACR elevation vs normal across BP-treatment groups",5,125,0.596091591296353,0.702977873561662
+"Albuminuria vs normal across BP-treatment groups",5,125,0.553051727437714,0.735742156788671

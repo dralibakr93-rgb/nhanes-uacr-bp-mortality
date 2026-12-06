@@ -1,0 +1,8 @@
+"metric","value"
+"Eligible fasting cohort before model-specific complete cases",14589
+"All-cause deaths in eligible fasting cohort",1730
+"Observed PSU-stratum cells",301
+"Observed strata",148
+"Design degrees of freedom",153
+"LDL missing with fasting TG observed",483
+"LDL missing and fasting TG >=200 mg/dL",366

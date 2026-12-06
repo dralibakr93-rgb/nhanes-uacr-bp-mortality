@@ -1,0 +1,3 @@
+"analysis","N","events","lowgrade_HR","lowgrade_lower","lowgrade_upper","lowgrade_p","albuminuria_HR","albuminuria_lower","albuminuria_upper","albuminuria_p"
+"Model 3, participants with complete income and education data",27150,639,1.22266463340995,0.946615626812597,1.57921416406897,0.123618721034879,2.34109289387902,1.75493989878065,3.12302201436011,7.2452124661e-09
+"Model 3 + income-to-poverty ratio and education, same participants",27150,639,1.20148761875266,0.931415132865865,1.54987013532218,0.157647602871977,2.25402280621852,1.682335965303,3.0199787175317,5.17540869123926e-08

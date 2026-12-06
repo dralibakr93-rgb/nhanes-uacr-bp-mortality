@@ -8,12 +8,14 @@ title: >-
   Self-Reported Major Cardiovascular Disease"
 abstract: >-
   Survey-weighted Cox analysis of NHANES 1999-2018 linked to the 2019 public-use
-  mortality files, examining all-cause mortality across urinary
+  mortality files, examining all-cause and heart-disease mortality across urinary
   albumin-to-creatinine ratio categories within six blood-pressure and
-  antihypertensive-treatment states. Includes cohort derivation from the raw
-  NHANES files, all statistical tests, and the figure generators.
+  antihypertensive-treatment states. Includes download and calibration of the raw
+  NHANES files, cohort derivation, all statistical analyses, and the figure scripts.
 type: software
 license: MIT
+version: 2.0.0
+repository-code: https://github.com/dralibakr93-rgb/nhanes-uacr-bp-mortality
 authors:
   - given-names: Ali
     family-names: Bakr
@@ -25,3 +27,4 @@ keywords:
   - hypertension
   - mortality
   - NHANES
+  - survey-weighted Cox regression

@@ -1,0 +1,5 @@
+"model","lowgrade","albuminuria"
+"Primary Model 3 (unstratified)","1.26 (1.12-1.41)","1.92 (1.69-2.17)"
+"Baseline stratified by BP-treatment group","1.26 (1.12-1.41)","1.92 (1.70-2.18)"
+"Baseline stratified by nonproportional categorical covariates (sex, smoking, BP group)","1.26 (1.12-1.41)","1.95 (1.71-2.21)"
+"Baseline stratified by all nonproportional covariates (sex, smoking, BP group, and categorized age and eGFR), continuous age and eGFR retained for adjustment","1.30 (1.17-1.45)","2.08 (1.80-2.40)"

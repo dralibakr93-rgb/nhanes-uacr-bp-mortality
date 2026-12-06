@@ -1,0 +1,19 @@
+"bp_stage","uacr_cat","percent","se","n"
+"Non-elevated BP","Normal UACR (<10 mg/g)",79.4004640768772,0.514116161801835,7823
+"Elevated BP","Normal UACR (<10 mg/g)",75.5153922709101,0.871939229613758,2546
+"Stage 1 hypertension","Normal UACR (<10 mg/g)",73.7988086280508,0.87410809100948,3381
+"Stage 2 hypertension","Normal UACR (<10 mg/g)",57.454557031532,1.05153493905748,1832
+"Treated - Controlled","Normal UACR (<10 mg/g)",67.7356750933462,1.04603437382286,2086
+"Treated - Uncontrolled","Normal UACR (<10 mg/g)",53.8163803942945,0.927286209283553,2348
+"Non-elevated BP","Low-grade UACR elevation (10-29 mg/g)",16.2877443173026,0.463049444813644,1724
+"Elevated BP","Low-grade UACR elevation (10-29 mg/g)",18.7134022736709,0.906749344762365,711
+"Stage 1 hypertension","Low-grade UACR elevation (10-29 mg/g)",19.2906879489647,0.731977188663272,989
+"Stage 2 hypertension","Low-grade UACR elevation (10-29 mg/g)",29.044412473945,0.913765688181962,1069
+"Treated - Controlled","Low-grade UACR elevation (10-29 mg/g)",23.1899293735834,0.898335783897429,872
+"Treated - Uncontrolled","Low-grade UACR elevation (10-29 mg/g)",29.3457606906219,0.827320013456254,1513
+"Non-elevated BP","Albuminuria (>=30 mg/g)",4.31179160582015,0.260960373716455,490
+"Elevated BP","Albuminuria (>=30 mg/g)",5.77120545541877,0.52644343712036,255
+"Stage 1 hypertension","Albuminuria (>=30 mg/g)",6.91050342298445,0.542438168509746,391
+"Stage 2 hypertension","Albuminuria (>=30 mg/g)",13.5010304945232,0.684708296764354,593
+"Treated - Controlled","Albuminuria (>=30 mg/g)",9.0743955330705,0.681226805174036,383
+"Treated - Uncontrolled","Albuminuria (>=30 mg/g)",16.8378589150831,0.669748319019497,984

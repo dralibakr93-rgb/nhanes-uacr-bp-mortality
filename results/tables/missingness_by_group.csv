@@ -1,0 +1,11 @@
+"grouping","group","N","not_in_model3","not_in_ses_model","missing_bmi","missing_smoking","missing_pir","missing_educ","pct_not_in_model3","pct_not_in_ses_model"
+"overall","All participants",29990,276,2840,251,27,2576,23,0.9,9.5
+"uacr_cat","Normal UACR (<10 mg/g)",20016,150,1787,133,18,1643,10,0.7,8.9
+"uacr_cat","Low-grade UACR elevation (10-29 mg/g)",6878,65,711,62,3,649,11,0.9,10.3
+"uacr_cat","Albuminuria (>=30 mg/g)",3096,61,342,56,6,284,2,2,11
+"bp_stage","Non-elevated BP",10037,69,877,64,6,807,11,0.7,8.7
+"bp_stage","Elevated BP",3512,23,316,19,4,293,2,0.7,9
+"bp_stage","Stage 1 hypertension",4761,37,445,36,1,410,0,0.8,9.3
+"bp_stage","Stage 2 hypertension",3494,51,385,42,9,335,6,1.5,11
+"bp_stage","Treated - Controlled",3341,35,314,35,0,281,2,1,9.4
+"bp_stage","Treated - Uncontrolled",4845,61,503,55,7,450,2,1.3,10.4

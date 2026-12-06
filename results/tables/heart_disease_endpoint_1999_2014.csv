@@ -1,0 +1,3 @@
+"endpoint","events","lowgrade_HR","lowgrade_lower","lowgrade_upper","albuminuria_HR","albuminuria_lower","albuminuria_upper","cycles"
+"Heart disease only (UCOD 001)",666,1.32036173445774,1.0233364531759,1.7035991480708,2.31153707376104,1.7622302259326,3.03206900253003,"NHANES 1999-2014"
+"Heart disease or cerebrovascular disease (UCOD 001 or 005)",833,1.4500397044342,1.14987337585882,1.82856233440941,2.2647497920509,1.76590454607379,2.90451238261905,"NHANES 1999-2014"

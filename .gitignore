@@ -1,12 +1,7 @@
 .DS_Store
-__pycache__/
-*.pyc
 .Rhistory
 .RData
 .Rproj.user/
 
-# Generated analysis files
-/data/raw/nhanes/
-/data/raw/mortality/
-/data/analytic/
-/results/
+# Rebuilt from the raw files by code/02_read_nhanes.R and code/03_derive_cohort.R
+data/analytic/*.rds

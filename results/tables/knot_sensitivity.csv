@@ -1,0 +1,4 @@
+"specification","overall_p","nonlinearity_p","knot_locations_mg_g"
+"3 knots (10th, 50th, 90th percentiles)",7.20701723886135e-20,0.867910901361997,"3.27, 6.9, 30.88"
+"4 knots (5th, 35th, 65th, 95th percentiles)",3.7990841112325e-19,0.266404408612517,"2.73, 5.35, 9.51, 64.24"
+"5 knots (5th, 27.5th, 50th, 72.5th, 95th percentiles)",1.25188742458903e-18,0.326439671547155,"2.73, 4.71, 6.9, 11.67, 64.24"

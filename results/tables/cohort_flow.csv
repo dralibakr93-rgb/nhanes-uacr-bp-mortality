@@ -1,0 +1,10 @@
+"step","criterion","n"
+0,"All NHANES 1999-2018 participants",101316
+1,"Aged 30 years or older",45524
+2,"Valid UACR",42085
+3,"Eligible for mortality linkage",41995
+4,"eGFR >=60 mL/min/1.73 m2",36000
+5,"No self-reported cardiovascular disease",32310
+6,"Classifiable BP-treatment category",30443
+7,"Complete demographics",30443
+8,"Not pregnant",29990
