@@ -6,7 +6,7 @@ __pycache__/
 .Rproj.user/
 
 # Generated analysis files
-analysis-v2/data/raw/nhanes/
-analysis-v2/data/raw/mortality/
-analysis-v2/data/analytic/
-analysis-v2/results/
+/data/raw/nhanes/
+/data/raw/mortality/
+/data/analytic/
+/results/

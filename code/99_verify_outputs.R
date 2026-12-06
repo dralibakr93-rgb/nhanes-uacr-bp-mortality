@@ -2,7 +2,7 @@
 # Recomputes the cohort size, deaths and the Model 1-3 all-cause hazard ratios directly from
 # data/analytic/cohort.rds and compares them with results/tables/models_allcause.csv and
 # results/tables/cohort_flow.csv. Prints one PASS/FAIL line per check and a final summary.
-# Usage, from the analysis-v2 directory:  Rscript code/99_verify_outputs.R
+# Usage, from the repository root:  Rscript code/99_verify_outputs.R
 
 source("code/00_setup.R")
 cohort <- read_cohort()
