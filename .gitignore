@@ -19,3 +19,9 @@ __pycache__/
 # Fitted survey-Cox object written by test_joint_bp_uacr_risk.R. Nothing reads
 # it back, and its results are already in joint_18_cells.csv.
 08_Analysis_Outputs/absolute_risk_model.rds
+
+# Downloads and derived files from the revised analysis
+data/raw/nhanes/
+data/raw/mortality/
+data/analytic/
+results/
