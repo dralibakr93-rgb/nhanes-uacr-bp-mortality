@@ -1,16 +1,32 @@
-# Low-grade UACR elevation and mortality across blood-pressure and treatment states (NHANES 1999-2018)
+# Low-grade UACR elevation and mortality across blood pressure levels and treatment status
 
-Analysis code, raw data and analytic dataset for a study of the urinary albumin-to-creatinine ratio
-(UACR) and mortality in US adults aged 30 years or older with eGFR of at least
-60 mL/min/1.73 m2 and no self-reported major cardiovascular disease.
+This repository contains the R code, public-use source data and results for a study of
+urinary albumin-to-creatinine ratio (UACR) and mortality in NHANES 1999–2018.
+The analytic cohort includes 29,990 US adults aged 30 years or older with eGFR
+≥60 mL/min/1.73 m² and no self-reported major cardiovascular disease. During a
+median follow-up of 9.25 years, 3,446 participants died.
 
-Paper: *(citation and DOI to be added on acceptance)*
+| Study resource | Location |
+| --- | --- |
+| Analytic dataset (one row per participant) | [Cohort CSV](data/analytic/nhanes_uacr_analytic_cohort.csv) · [Data dictionary](data/analytic/data_dictionary.csv) |
+| Source data and provenance | [NHANES and linked mortality files](data/raw/) |
+| Statistical analyses | [R scripts](code/analysis/) · [Figure scripts](code/figures/) |
+| Study results | [Tables](results/tables/) · [Figures](results/figures/) |
 
-The analytic cohort has 29,990 participants and 3,446 deaths. Median follow-up is 9.25
-years (maximum 20.75). The code here produces every table and figure in the paper and
-supplement. Run `Rscript run_all.R` from this directory to reproduce them.
+## Reproducing the analysis
 
-The version submitted with the original manuscript is tagged `v1.0.0`.
+Use R 4.5.3 with a UTF-8 locale. The required packages are listed in
+[the setup script](code/00_setup.R), with package versions in the
+[session record](environment/sessionInfo.txt). From the repository root, run
+
+```sh
+Rscript run_all.R
+Rscript code/99_verify_outputs.R
+```
+
+The first command reads the raw files, derives the cohort, exports the analytic CSV
+and generates the tables and figures. The second refits the all-cause mortality
+models and checks the estimates and cohort counts against the reported values.
 
 ## Data sources
 
@@ -50,40 +66,9 @@ Corrections follow the NHANES laboratory documentation and are applied in
 
 eGFR uses the race-free CKD-EPI 2021 creatinine equation (`code/helpers/ckdepi_2021.R`).
 
-Version 2.0.0 adds the 2005-2006 serum creatinine correction, which was missing from version 1.
-The correction raised the 2005-2006 mean eGFR from 91.9 to 94.3 mL/min/1.73 m2 and added 39
-participants from that cycle (29,951 to 29,990).
-
-## Requirements
-
-R 4.5.3 under a UTF-8 locale, with survey 4.5, survival 3.8-12, mice 3.20.0, mitools 2.4,
-MASS 7.3-66, Hmisc 5.3-0, dplyr 1.2.1, haven 2.5.5, ggplot2 4.0.3, ragg 1.5.2, scales 1.4.0
-and cowplot 1.2.0. The full session record is in `environment/sessionInfo.txt`.
-`code/00_setup.R` stops with a list of any missing packages.
-
-## Layout
-
-```
-run_all.R                 runs the whole pipeline in order
-code/00_setup.R           packages, paths, survey design, model covariate sets, helpers
-code/01_download_nhanes.R downloads missing raw files from CDC
-code/02_read_nhanes.R     reads the raw files into data/analytic/*.rds
-code/03_derive_cohort.R   calibration, derived variables, eligibility, spline bases
-code/04_export_analytic_dataset.R  writes the analytic cohort as CSV with a data dictionary
-code/analysis/            one script per analysis (10-32), each writing results/tables/*.csv
-code/figures/             one script per figure, writing results/figures/*.pdf|png|tiff
-code/helpers/             CKD-EPI 2021 equation
-code/99_verify_outputs.R  recomputes the headline estimates and checks them
-data/raw/                 raw NHANES (.xpt) and linked mortality (.dat) files from CDC
-data/analytic/            analytic cohort CSV and data dictionary (the .rds files are rebuilt)
-results/tables/           result CSVs
-results/figures/          figures
-environment/              sessionInfo.txt from the last full run
-```
-
 ## Models
 
-All models are survey-weighted Cox models (`survey::svycoxph`) using the NHANES strata,
+The primary mortality analyses use survey-weighted Cox models (`survey::svycoxph`) using the NHANES strata,
 primary sampling units and 20-year pooled examination weights. Follow-up runs from the
 examination to death or 31 December 2019.
 
@@ -92,9 +77,10 @@ examination to death or 31 December 2019.
 - Model 3 (primary): adds body-mass index, smoking status, diabetes, blood-pressure and
   treatment category, and eGFR.
 
-Age, body-mass index and eGFR enter Models 2 and 3 as restricted cubic splines with four
-knots at the 5th, 35th, 65th and 95th percentiles (`results/tables/spline_knots.csv`).
-The linear specification (version 1) is kept as a sensitivity analysis (`M3_linear`).
+Model 2 uses a restricted cubic spline for age. Model 3 also uses splines for
+body-mass index and eGFR. Each spline has four knots at the 5th, 35th, 65th
+and 95th percentiles ([knot locations](results/tables/spline_knots.csv)).
+The sensitivity model `M3_linear` uses linear terms for all three covariates.
 
 ## Where each result comes from
 
@@ -127,28 +113,6 @@ The linear specification (version 1) is kept as a sensitivity analysis (`M3_line
 In the result tables, `lowgrade` refers to the 10-29 mg/g UACR category and
 `albuminuria` to 30 mg/g or higher; the reference category is below 10 mg/g.
 
-## Running it
-
-From the repository root:
-
-```
-Rscript run_all.R
-Rscript code/99_verify_outputs.R
-```
-
-The raw files are already in `data/raw/`. Multiple imputation is the slowest step (about 20
-minutes on an 8-core laptop) and prints nothing while it runs. The jackknife confidence
-intervals in the joint-category and discrimination analyses also take several minutes.
-Once `data/analytic/cohort.rds` exists, each script in `code/analysis/` and
-`code/figures/` can also be run on its own, for example:
-
-```
-Rscript code/analysis/11_models_allcause.R
-```
-
-Two independent full runs from the raw files produced byte-identical result tables and
-figures.
-
 ## Disclaimer
 
 The analyses, interpretations and conclusions are the authors' own and do not
@@ -157,4 +121,4 @@ necessarily represent the views of the National Center for Health Statistics.
 ## License
 
 The code is MIT licensed. The NHANES source data are public-domain US Government works.
-Please cite the paper if you use any of this.
+Software citation details are in [CITATION.cff](CITATION.cff).
